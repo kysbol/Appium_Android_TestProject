@@ -9,8 +9,14 @@ public class ReminderBaseHelper extends BaseHelper {
         super(driver);
     }
 
+   // public void enterReminderTitle(String text) {
+    //    tap(By.id("com.blanyal.remindly:id/reminder_title"));
+   // }
+
     public void enterReminderTitle(String text) {
         tap(By.id("com.blanyal.remindly:id/reminder_title"));
+        driver.findElement(By.id("com.blanyal.remindly:id/reminder_title"))
+                .sendKeys(text);
     }
 
     public void saveReminder() {
