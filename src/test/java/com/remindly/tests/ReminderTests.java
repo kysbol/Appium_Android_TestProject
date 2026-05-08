@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 public class ReminderTests extends TestBase {
 
     @Test
-    public void addReminderPositivTest() {
+    public void addReminderPositiveTest() {
         app.getMainScreen().tapOnAddReminder();
         app.getReminder().enterReminderTitle("First test");
         app.getReminder().saveReminder();

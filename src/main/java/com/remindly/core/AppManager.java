@@ -16,7 +16,7 @@ public class AppManager {
     ReminderBaseHelper reminder;
 
     public void init() throws MalformedURLException {
-        // Используем UiAutomator2Options вместо DesiredCapabilities
+
         UiAutomator2Options options = new UiAutomator2Options();
         options.setPlatformName("Android");
         options.setAutomationName("UIAutomator2");
@@ -26,7 +26,6 @@ public class AppManager {
         options.setAppActivity("com.blanyal.remindme.MainActivity");
         options.setApp("C:/Mob/Remindly.apk");
 
-        // Appium 2.x по умолчанию использует URL без /wd/hub
         driver = new AndroidDriver(new URL("http://127.0.0.1:4723/wd/hub"), options);
 
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(20));
