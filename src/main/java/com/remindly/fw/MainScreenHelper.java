@@ -16,4 +16,13 @@ public class MainScreenHelper extends BaseHelper {
     public boolean isNoReminderTextPresent() {
         return isElementPresent(By.id("no_reminder_text"));
     }
+
+    public void tapOnAddReminder() {
+        tap(By.id("add_reminder"));
+    }
+
+    public String isReminderTitle() {
+        return isTextPresent(By.id("recycle_title"));
+    }
+
 }

@@ -35,4 +35,8 @@ public class BaseHelper {
     public void tap(By locator) {
         driver.findElement(locator).click();
     }
+
+    public String isTextPresent(By locator) {
+        return driver.findElement(locator).getText();
+    }
 }
