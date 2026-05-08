@@ -12,10 +12,11 @@ public class TestBase {
     @BeforeMethod
     public void setUp() throws MalformedURLException {
         app.init();
+        app.getMainScreen().confirm();
     }
 
-    @AfterMethod (enabled = false)
-    public void tearDown(){
+    @AfterMethod(enabled = false)
+    public void tearDown() {
         app.stop();
     }
 
